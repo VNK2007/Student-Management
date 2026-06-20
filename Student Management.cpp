@@ -203,7 +203,7 @@ void deleteStudent() {
     else cout << "Student with ID " << id << " not found.\n";
 }
 
-// ---- Menu ----
+
 void showMenu() {
     cout << "\n========= Student Management System =========\n";
     cout << "1. Add Student\n";
